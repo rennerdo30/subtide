@@ -9,10 +9,10 @@
     "preview": "astro preview"
   },
   "dependencies": {
-    "@astrojs/starlight": "^0.43.2",
-    "astro": "^7.2.4",
-    "astro-mermaid": "^2.2.0",
-    "mermaid": "^12.3.0",
+    "@astrojs/starlight": "^0.43.3",
+    "astro": "^7.5.2",
+    "astro-mermaid": "^2.2.2",
+    "mermaid": "^13.0.0",
     "starlight-theme-galaxy": "^1.0.0"
   },
   "overrides": {
